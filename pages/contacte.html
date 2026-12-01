@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCDescomponentes - Contacta'ns</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <a href="../index.html" class="logo">PC<span>Descomponentes</span></a>
+        <a href="cistell.html" class="cart-link">Cistell (3)</a>
+    </header>
+
+    <nav class="main-nav">
+        <a href="processadors.html">Processadors</a>
+        <a href="plaques.html">Plaques base</a>
+        <a href="grafiques.html">GPU</a>
+        <a href="font-alimentacio.html">PSU</a>
+        <a href="ram.html">RAM</a>
+        <a href="ssd.html">SSD</a>
+        <a href="contacte.html">Contacta'ns</a>
+    </nav>
+
+    <main class="container container-narrow">
+        <div class="page-header">
+            <h1>Contacta'ns</h1>
+            <p class="subtitle">Tens algun dubte sobre un producte o una comanda? Escriu-nos i et respondrem en 24 hores.</p>
+        </div>
+
+        <form action="#" method="post" class="contact-card">
+            <fieldset class="form-fieldset">
+                <legend>Les teves dades</legend>
+
+                <div class="form-group">
+                    <label for="nom">Nom i cognoms</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="correu">Correu electrònic</label>
+                    <input type="email" id="correu" name="correu" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefon">Telèfon (opcional)</label>
+                    <input type="tel" id="telefon" name="telefon" placeholder="9 xifres">
+                </div>
+            </fieldset>
+
+            <fieldset class="form-fieldset">
+                <legend>La teva consulta</legend>
+
+                <div class="form-group">
+                    <label for="motiu">Motiu del contacte</label>
+                    <select id="motiu" name="motiu">
+                        <option value="" selected disabled>Tria un motiu</option>
+                        <option value="dubte">Dubte sobre un producte</option>
+                        <option value="comanda">Estat de la comanda</option>
+                        <option value="garantia">Garantia o devolució</option>
+                        <option value="altres">Altres</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="comanda">Número de comanda (opcional)</label>
+                    <input type="text" id="comanda" name="comanda" placeholder="Per exemple: BF-12345">
+                </div>
+
+                <fieldset class="radio-fieldset">
+                    <legend>Com prefereixes que et contestem?</legend>
+                    <label class="radio-option">
+                        <input type="radio" name="resposta" value="correu" checked> Per correu
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="resposta" value="telefon"> Per telèfon
+                    </label>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="missatge">Missatge</label>
+                    <textarea id="missatge" name="missatge" rows="5" placeholder="Explica'ns en què et podem ajudar..." required></textarea>
+                </div>
+            </fieldset>
+
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" name="privacitat" required>
+                    He llegit i accepto la política de privacitat.
+                </label>
+            </div>
+
+            <div class="form-actions">
+                <button type="reset" class="btn-outline">Esborra-ho tot</button>
+                <button type="submit" class="btn-primary">Envia el missatge</button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>© 2026 PCDescomponentes · Pàgina de pràctiques</p>
+        </div>
+    </footer>
+
+    <script src="../js/store.js"></script>
+</body>
+</html>
